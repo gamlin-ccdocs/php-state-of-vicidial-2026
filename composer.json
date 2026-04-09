@@ -1,0 +1,31 @@
+{
+    "name": "vicistack/state-of-vicidial-2026",
+    "description": "The State of VICIdial in 2026: Where the World's Most Deployed Open-Source Dialer Stands Today",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "state",
+        "vicidial",
+        "2026"
+    ],
+    "homepage": "https://vicistack.com/blog/state-of-vicidial-2026/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\StateOfVicidial2026\\": "src/"
+        }
+    }
+}
